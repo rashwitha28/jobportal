@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header style="text-align: center;">
+        <h1 style="background-color:lightblue ;">JOB PORTAL</h1>
+        <img src="{% static 'image/8.jpg' %}" alt="Logo" style="height:400px; width:100%;border: 10px solid lightblue;box-sizing: border-box;">
+        <marquee>
+            <h2>Welcome to the Job Portal! Find your dream job or post job openings with ease.</h2>
+        </marquee>
+    </header>
+    {% block body_block%}
+    <section style="width:100%; display: flex;">
+    <div style="width:40%" >
+    <h1>Welcome to the Job Portal Page</h1>
+    <a href="/recrulist/"><button class="b1"><h2>apply job</h2></button></a><br><br>
+    <a href="/recruiter/"><button class="b1"><h2>post job</h2></button></a><br><br>
+    <a href="/jobs1/"><button class="b1"><h2>view job list</h2></button></a><br><br>
+    <a href="/applilist/"><button class="b1"><h2>view applicant data</h2></button></a><br><br>
+    </div >
+    <div style="width:60%">
+    <img src="{% static 'image/1.svg' %}" alt="Job Portal Image" style="height:400px; width:100%;">
+    </div>
+    </section>
+    {% endblock %}
+</body>
+</html>

@@ -1,0 +1,17 @@
+{% extends 'jobapp/home.html' %}
+{% load static %}
+{% block body_block%}
+<section style="display: flex;text-align: center;">
+    <div class="d1" style=" padding:20px; margin-left:50px;margin-right: 30px;">
+        <h1>Applicant Form</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <input type="submit" value="Submit">
+    </form>
+    </div>
+    <div>
+        <img src="{% static 'image/6.avif' %}" style="height:400px; width:100%; margin-right:80px;">
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends 'jobapp/home.html' %}
+{% load static %}
+{% block body_block%}
+<section style="display: flex;">
+<div style=" background-color: lightblue;width: 50%; padding: 20px; margin-right: 10px;">
+    <h1>about our job portal jobs</h1>
+    <p>Our job portal is a comprehensive platform designed to connect job seekers with potential employers. We offer a wide range of job listings across various industries, making it easier for candidates to find opportunities that match their skills and career aspirations. Employers can post job openings, search for qualified candidates, and manage applications efficiently. Our user-friendly interface and advanced search features ensure a seamless experience for both job seekers and recruiters. Join us today to explore exciting career opportunities and find the perfect fit for your professional journey.</p>
+    <p>Our job portal is a comprehensive platform designed to connect job seekers with potential employers. We offer a wide range of job listings across various industries, making it easier for candidates to find opportunities that match their skills and career aspirations. Employers can post job openings, search for qualified candidates, and manage applications efficiently. Our user-friendly interface and advanced search features ensure a seamless experience for both job seekers and recruiters. Join us today to explore exciting career opportunities and find the perfect fit for your professional journey.</p>
+    
+</div>
+<br><br>
+<div>
+    <img src="{% static 'image/2.jpg' %}" alt="Job Portal Image"style="height:400px; width:100%;">
+</div>
+</section>
+<br><br>
+<section>
+    <div>
+        <h1>Applicant Data</h1>
+        <table border="2">
+            <tr>
+                <th>Applicant Name</th>
+                <th>Applicant Email</th>
+                <th>Resume</th>
+                <th>Job Role</th>
+            </tr>
+            {% for i in a %}
+            <tr>
+                <td>{{ i.applicantname }}</td>
+                <td>{{ i.applicantemail }}</td>
+                <td><a href="{{ i.applicantresume.url }}">Download Resume</a></td>
+                <td>{{ i.jobrole }}</td>
+            </tr>
+            {% endfor %}
+    </div>
+</section>
+{% endblock %}
